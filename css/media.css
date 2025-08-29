@@ -1,0 +1,134 @@
+@media screen and (max-width: 700px) {
+    .s0 {
+        padding: 15px 20px;
+        justify-content: center;
+    }
+
+    .s0-logo img {
+        max-height: 70px;
+    }
+
+    .s1 .container {
+        padding: 30px;
+    }
+
+    .s1 .hero-title {
+        font-size: 24px;
+        margin: 10px 0;
+    }
+
+    .s1 .hero-subtitle {
+        font-size: 13px;
+    }
+
+    .s1 .hero-note {
+        font-size: 8px;
+        margin-top: 20px;
+    }
+
+    .s1 .bottom-nav {
+        flex-wrap: wrap;
+        position: relative;
+        margin-top: 20px;
+    }
+
+    .s1 .bottom-nav a {
+        flex: 1 0 45%;
+        padding: 10px 5px;
+        font-size: 11px;
+    }
+
+    .s2 .s2-content,
+    .s3 .s3-content,
+    .s4 .s4-content,
+    .s5 .s5-content,
+    .s6 .s6-content {
+        padding: 30px;
+        gap: 1.5rem;
+    }
+
+    .s2 .s2-title,
+    .s3 .s3-title,
+    .s4 .s4-title,
+    .s5 .s5-title,
+    .s6 .s6-title {
+        font-size: 1.3rem;
+        text-align: center;
+    }
+
+    .s2 .s2-box {
+        flex-direction: column;
+        gap: 2rem;
+        padding: 0 10px;
+        max-width: 100%;
+    }
+
+    .s2 .s2-box .s2-text {
+        font-size: 1.1rem;
+        text-align: center;
+        order: 2;
+    }
+
+    .s2 .s2-box .s2-image {
+        order: 1;
+        max-width: 180px;
+    }
+
+    .s2 .s2-img-center,
+    .s2 .s2-img-bottom,
+    .s3 .s3-img,
+    .s4 .s4-img,
+    .s5 .s5-img,
+    .s6 .s6-img {
+        padding: 15px;
+    }
+
+    .s3 .img-small img {
+        width: 100%;
+    }
+
+    .s3 .s3-note p,
+    .s5 .s5-note {
+        font-size: 1.1rem;
+        padding: 0 10px;
+        text-align: center;
+    }
+
+
+    .s5 .s5-img-text .s5-text-right {
+        text-align: center;
+        font-size: 0.9rem;
+    }
+
+    .s6 .s6-img-row {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .s6 .s6-img-row img {
+        width: 100%;
+        margin-bottom: 15px;
+    }
+
+    .s7 {
+        padding: 30px;
+    }
+
+    .s7 .s7-references-header {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .s7 .s7-info {
+        text-align: center;
+    }
+
+    .s7 .s7-references-text {
+        font-size: 0.75rem;
+    }
+
+    .s7 .s7-info p {
+        font-size: .7rem;
+    }
+}
